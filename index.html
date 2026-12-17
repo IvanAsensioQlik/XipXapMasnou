@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>XipXap Masnou</title>
-<meta name="claude:search" content="Web trilingüe (català, castellà, anglès) d'una perruqueria canina i felina i botiga de mascotes al Masnou. Mostra serveis, galeria de gossos amb marcs de fusta, pinsos, accessoris, llits viscoelàstics, horari i contacte. Estil alegre i colorit, adaptat a mòbil.">
+<meta name="claude:search" content="Web trilingüe (català, castellà, anglès) d'una perruqueria canina i felina i botiga de mascotes al Masnou. Mostra serveis, galeria de gossos amb marcs de fusta, ressenyes de clients de Google, pinsos, accessoris, llits viscoelàstics, horari i contacte. Estil alegre i colorit, adaptat a mòbil.">
 <link rel="icon" href="img/General/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -195,7 +195,56 @@ background-color:#f6a6cf;background-image:radial-gradient(circle,#fff 2.2px,tran
     <img class="gal-art" src="img/General/xipxap77.png" alt="Un beagle assegut" data-i18n-alt="gal_alt" width="780" height="700" loading="lazy">
   </div>
 </section>
-<div class="wave" style="background:#f3e2c4"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fdeaf4" d="M0,30 C120,0 240,0 360,30 S600,60 720,30 S960,0 1080,30 S1320,60 1440,30 L1440,60 L0,60 Z"/></svg></div>
+<div class="wave" style="background:#f3e2c4"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff7e8" d="M0,30 C120,0 240,0 360,30 S600,60 720,30 S960,0 1080,30 S1320,60 1440,30 L1440,60 L0,60 Z"/></svg></div>
+
+<style>
+.rev{background:var(--cream)}
+.score{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin:0 auto 30px;text-align:left}
+.score-n{font:700 3.6rem/1 var(--display);color:var(--blue-d);background:#fff;border:3px solid var(--navy);border-radius:24px;padding:10px 20px;box-shadow:0 6px 0 var(--navy);transform:rotate(-2deg)}
+.stars{color:#f5a800;letter-spacing:2px;font-size:1.4rem;line-height:1}
+.score-t{display:flex;flex-direction:column;gap:6px}
+.score-t span{font-weight:700}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev-card{background:#fff;border:3px solid var(--navy);border-radius:22px;padding:22px 20px 18px;box-shadow:0 6px 0 var(--navy);display:flex;flex-direction:column;gap:14px;position:relative;margin:0}
+.rev-card:nth-child(3n+1){background:#e6f5fc}.rev-card:nth-child(3n+2){background:#fff}.rev-card:nth-child(3n){background:#fff3c4}
+.rev-card blockquote{margin:0;font-size:1rem;line-height:1.6;flex:1}
+.rev-card blockquote::before{content:"\201C";display:block;font:700 3rem/0.6 var(--display);color:#e0509a;margin-bottom:6px}
+.rev-who{display:flex;align-items:center;gap:12px}
+.av{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;font:700 1.1rem var(--display);color:#fff;background:var(--blue);border:2.5px solid var(--navy)}
+.rev-card:nth-child(2n) .av{background:#e0509a}.rev-card:nth-child(3n) .av{background:#f0a500}
+.rev-who b{display:block;line-height:1.2}
+.rev-who small{color:#4a6a82;font-weight:700}
+.rev-btns{margin-top:30px}
+.rev-note{text-align:center;font-size:.9rem;margin:16px 0 0;color:#4a6a82}
+@media (max-width:900px){.rev-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.rev-grid{grid-template-columns:1fr}.score-n{font-size:3rem}}
+</style>
+<section class="rev" id="reviews">
+  <div class="wrap">
+    <h2 class="sec-title" data-i18n="rev_h">Què diuen els nostres clients</h2>
+    <div class="score">
+      <div class="score-n" data-i18n="rev_score">4,9</div>
+      <div class="score-t">
+        <div class="stars" role="img" aria-label="4,9 / 5">★★★★★</div>
+        <span data-i18n="rev_count">28 ressenyes a Google</span>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev-card"><blockquote lang="ca">Vaig portar els meus dos gossos per tallar-los els cabells i van sortir preciosos. La Maria Eugenia és una gran professional.</blockquote><figcaption class="rev-who"><span class="av" aria-hidden="true">J</span><span><b>Jaume T.</b><small>Google · 5/5</small></span></figcaption></figure>
+      <figure class="rev-card"><blockquote lang="es">Mi perrita Flor va con María Eugenia desde hace más de 10 años y hemos tenido un servicio impecable, respetuoso y cariñoso, tanto para nosotros como para Flor.</blockquote><figcaption class="rev-who"><span class="av" aria-hidden="true">M</span><span><b>Monica G.</b><small>Google · 5/5</small></span></figcaption></figure>
+      <figure class="rev-card"><blockquote lang="ca">Botiga amb un bon assortiment de productes per a gats i gossos. Atenció personalitzada. La propietària s'interessa molt per les necessitats dels animals.</blockquote><figcaption class="rev-who"><span class="av" aria-hidden="true">E</span><span><b>Eulàlia B.</b><small>Google · 5/5</small></span></figcaption></figure>
+      <figure class="rev-card"><blockquote lang="es">Hace dos años que llevo a Cleysi con María Eugenia, y hago esta reseña por agradecimiento al servicio tan profesional y humano que dedica a mi perrita.</blockquote><figcaption class="rev-who"><span class="av" aria-hidden="true">J</span><span><b>Jose R.</b><small>Google · 5/5</small></span></figcaption></figure>
+      <figure class="rev-card"><blockquote lang="ca">Sense cap dubte la millor opció per cuidar de les teves mascotes, tracte immillorable.</blockquote><figcaption class="rev-who"><span class="av" aria-hidden="true">L</span><span><b>Lourdes P.</b><small>Google · 5/5</small></span></figcaption></figure>
+      <figure class="rev-card"><blockquote lang="es">Súper recomendable. María Eugenia es muy buena profesional y muy buena persona. Siempre deja a mi perro guapísimo.</blockquote><figcaption class="rev-who"><span class="av" aria-hidden="true">T</span><span><b>Toni B.</b><small>Google · 5/5</small></span></figcaption></figure>
+    </div>
+    <div class="btns rev-btns">
+      <a class="btn" href="https://www.google.com/search?q=Perruqueria+canina+Xip+Xap+Masnou+Ressenyes&amp;hl=ca" target="_blank" rel="noopener" data-i18n="rev_b1">Veure-les totes a Google</a>
+      <a class="btn alt" href="https://www.google.com/search?q=Perruqueria+canina+Xip+Xap+Masnou+Ressenyes&amp;hl=ca" target="_blank" rel="noopener" data-i18n="rev_b2">Deixa'ns la teva ressenya</a>
+    </div>
+    <p class="rev-note" data-i18n="rev_note">Ressenyes de clients reals, publicades a Google. Es mostren en l'idioma original.</p>
+  </div>
+</section>
+<div class="wave" style="background:var(--cream)"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fdeaf4" d="M0,30 C120,0 240,0 360,30 S600,60 720,30 S960,0 1080,30 S1320,60 1440,30 L1440,60 L0,60 Z"/></svg></div>
 
 <style>
 .shop{background:var(--blush)}
@@ -313,7 +362,7 @@ background-color:#f6a6cf;background-image:radial-gradient(circle,#fff 2.2px,tran
       <div class="card">
         <h3 data-i18n="c_h3">Xip Xap Masnou</h3>
         <p><strong data-i18n="c_addr_l">Adreça</strong><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Carrer+Sant+Miquel+7+08320+El+Masnou" target="_blank" rel="noopener">C/ Sant Miquel, 7<br>08320 El Masnou (Barcelona)</a></p>
-        <p><strong data-i18n="c_tel_l">Telèfons</strong><br><a class="big-tel" href="tel:+34934408840">934 40 88 40</a><br><a class="big-tel" href="tel:+34665069128">665 06 91 28</a></p>
+        <p><strong data-i18n="c_tel_l">Telèfons</strong><br><a class="big-tel" href="tel:+34935408840">935 40 88 40</a><br><a class="big-tel" href="tel:+34665069128">665 06 91 28</a></p>
         <p><strong data-i18n="c_person_l">Contacte</strong><br>María Eugenia Melo</p>
         <p><strong>Email</strong><br><a href="mailto:caymanhava@gmail.com">caymanhava@gmail.com</a></p>
         <div class="social">
@@ -378,6 +427,8 @@ background-color:#f6a6cf;background-image:radial-gradient(circle,#fff 2.2px,tran
     bed_p:'Camas de viscoelástica ideales para razas grandes y perros con problemas articulares.',bed_h3:'Cómo están hechas',
     bed1:'Funda de los laterales',bed2:'Relleno de los laterales',bed3:'Cojín central-colchoneta',bed4:'Cojín de relleno',bed5:'Funda del cojín de relleno',
     bed_alt:'Cama para mascotas',bed_art_alt:'Un perro tumbado en una cama',
+    rev_h:'Lo que dicen nuestros clientes',rev_score:'4,9',rev_count:'28 reseñas en Google',rev_b1:'Ver todas en Google',rev_b2:'Déjanos tu reseña',
+    rev_note:'Reseñas de clientes reales, publicadas en Google. Se muestran en su idioma original.',
     c_h:'Ven a vernos',c_sub:'Llámanos o pasa por la tienda. Te esperamos con el rabo moviéndose.',
     c_addr_l:'Dirección',c_tel_l:'Teléfonos',c_person_l:'Contacto',h_h3:'Horario',
     d1:'Lunes a jueves',d2:'Viernes',d3:'Sábado',d4:'Domingo',closed:'Cerrado',
@@ -408,6 +459,8 @@ background-color:#f6a6cf;background-image:radial-gradient(circle,#fff 2.2px,tran
     bed_p:'Memory foam beds, ideal for large breeds and dogs with joint problems.',bed_h3:'How they are made',
     bed1:'Side cover',bed2:'Side filling',bed3:'Central cushion-mattress',bed4:'Filling cushion',bed5:'Filling cushion cover',
     bed_alt:'Pet bed',bed_art_alt:'A dog lying on a bed',
+    rev_h:'What our customers say',rev_score:'4.9',rev_count:'28 reviews on Google',rev_b1:'See all on Google',rev_b2:'Leave us a review',
+    rev_note:'Reviews from real customers, posted on Google. Shown in their original language.',
     c_h:'Come and see us',c_sub:'Call us or drop by the shop. We will be waiting with wagging tails.',
     c_addr_l:'Address',c_tel_l:'Phone numbers',c_person_l:'Contact',h_h3:'Opening hours',
     d1:'Monday to Thursday',d2:'Friday',d3:'Saturday',d4:'Sunday',closed:'Closed',
