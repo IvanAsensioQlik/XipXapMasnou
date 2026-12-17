@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XipXap Masnou</title>
+<meta name="claude:search" content="Web trilingüe (català, castellà, anglès) d'una perruqueria canina i felina i botiga de mascotes al Masnou. Mostra serveis, galeria de gossos amb marcs de fusta, pinsos, accessoris, llits viscoelàstics, horari i contacte. Estil alegre i colorit, adaptat a mòbil.">
+<link rel="icon" href="img/General/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Idea: botiga alegre; seccions de colors suaus separades per onades, fotos penjades amb marcs */
+:root{--blue:#1b86c6;--blue-d:#126497;--navy:#12354f;--sun:#ffc83d;--pink:#f6a6cf;--cream:#fff7e8;--sky:#e6f5fc;--blush:#fdeaf4;
+--display:'Fredoka','Trebuchet MS',sans-serif;--body:'Nunito','Segoe UI',system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--cream);color:var(--navy);font:400 1.0625rem/1.65 var(--body);-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0 0 .5em;text-wrap:balance;font-weight:600}
+a{color:var(--blue-d)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(255,247,232,.96);backdrop-filter:blur(6px);border-bottom:3px solid var(--sun)}
+.top-in{max-width:1120px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.top .logo img{height:46px;width:auto;display:block}
+.nav{display:flex;gap:4px;flex-wrap:wrap;font-family:var(--display);font-weight:500}
+.nav a{text-decoration:none;color:var(--navy);padding:6px 12px;border-radius:99px}
+.nav a:hover{background:var(--sun)}
+.langs{display:flex;gap:4px}
+.langs button{font:700 .85rem var(--body);border:2px solid var(--blue);background:#fff;color:var(--blue-d);padding:5px 10px;border-radius:99px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--blue);color:#fff}
+@media (max-width:760px){.nav{order:3;width:100%;justify-content:center;font-size:.95rem}.nav a{padding:4px 9px}}
+</style>
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#top" aria-label="XipXap"><img src="img/General/logo.png" alt="XipXap" width="120" height="46"></a>
+    <nav class="nav" aria-label="Menú">
+      <a href="#about" data-i18n="nav_about">Qui som</a>
+      <a href="#services" data-i18n="nav_services">Serveis</a>
+      <a href="#gallery" data-i18n="nav_gallery">Galeria</a>
+      <a href="#shop" data-i18n="nav_shop">Botiga</a>
+      <a href="#contact" data-i18n="nav_contact">Contacte</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="ca" aria-pressed="true">CAT</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.hero{padding:28px 0 8px}
+.hero-img{display:block;width:100%;border-radius:28px;box-shadow:0 12px 28px rgba(18,53,79,.18);border:6px solid #fff}
+.hero-txt{text-align:center;padding:28px 0 12px}
+.hero-txt h1{font-size:clamp(2rem,6vw,3.4rem);color:var(--blue-d)}
+.hero-txt h1 em{font-style:normal;color:#e0509a}
+.hero-txt p{max-width:640px;margin:0 auto 20px;font-size:1.2rem}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;font:600 1.05rem var(--display);text-decoration:none;padding:12px 24px;border-radius:99px;border:3px solid var(--navy);color:var(--navy);background:var(--sun);box-shadow:0 5px 0 var(--navy);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(3px);box-shadow:0 2px 0 var(--navy)}
+.btn.alt{background:#fff}
+.wave{display:block;width:100%;height:38px;line-height:0}
+.wave svg{display:block;width:100%;height:100%}
+section{padding:44px 0}
+.sec-title{text-align:center;font-size:clamp(1.7rem,4.5vw,2.5rem);color:var(--blue-d)}
+.sec-sub{text-align:center;max-width:620px;margin:0 auto 28px}
+</style>
+<main id="top">
+<section class="hero" style="background:var(--cream);padding-bottom:30px">
+  <div class="wrap">
+    <img class="hero-img" src="img/General/xipxap01.jpg" alt="Perruqueria canina i felina el Masnou" data-i18n-alt="hero_alt" width="1600" height="698">
+    <div class="hero-txt">
+      <h1 data-i18n="hero_h1">Perruqueria canina i felina i tot per a la teva mascota</h1>
+      <p data-i18n="hero_p">Al Masnou mimem la teva mascota tant com tu. Pentinats, bany, pinsos, joguines i molt més, tot en un sol lloc.</p>
+      <div class="btns">
+        <a class="btn" href="#contact" data-i18n="hero_b1">Demana cita</a>
+        <a class="btn alt" href="#shop" data-i18n="hero_b2">Mira la botiga</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wave" style="background:var(--cream)"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#e6f5fc" d="M0,30 C120,0 240,0 360,30 S600,60 720,30 S960,0 1080,30 S1320,60 1440,30 L1440,60 L0,60 Z"/></svg></div>
+
+<style>
+.about{background:var(--sky)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.about-grid img{border-radius:24px;display:block;width:100%;box-shadow:0 10px 22px rgba(18,53,79,.15)}
+.about h2{font-size:clamp(1.7rem,4.5vw,2.4rem);color:var(--blue-d)}
+.badges{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.badges li{background:#fff;border:2.5px solid var(--navy);border-radius:99px;padding:6px 16px;font-weight:700;font-size:.95rem;box-shadow:0 3px 0 var(--navy)}
+.badges li:nth-child(2){background:var(--sun)}
+.badges li:nth-child(3){background:var(--pink)}
+@media (max-width:760px){.about-grid{grid-template-columns:1fr}}
+</style>
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <h2 data-i18n="about_h">Més que un negoci, un estil de vida</h2>
+      <p data-i18n="about_p1">A Xip Xap som més que un negoci: el nostre és un estil de vida, en què cuidem al màxim cada detall i mimem la teva mascota tant com tu.</p>
+      <p data-i18n="about_p2">Tenim més de 20 anys d'experiència en perruqueria canina i felina, formats amb els millors perruquers canins de Catalunya. Amb àmplia experiència en el cuidat animal, assessorats per excel·lents veterinaris. A més, participem de manera activa en associacions dedicades al rescat d'animals.</p>
+      <ul class="badges">
+        <li data-i18n="about_b1">+20 anys d'experiència</li>
+        <li data-i18n="about_b2">Formats amb els millors de Catalunya</li>
+        <li data-i18n="about_b3">Implicats en el rescat animal</li>
+      </ul>
+    </div>
+    <img src="img/General/xipxap1.jpg" alt="Un gos i un gat" data-i18n-alt="about_alt" width="780" height="700" loading="lazy">
+  </div>
+</section>
+<div class="wave" style="background:var(--sky)"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff7e8" d="M0,30 C120,0 240,0 360,30 S600,60 720,30 S960,0 1080,30 S1320,60 1440,30 L1440,60 L0,60 Z"/></svg></div>
+
+<style>
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.svc{background:#fff;border:3px solid var(--navy);border-radius:22px;padding:20px 18px;display:flex;gap:14px;align-items:center;box-shadow:0 6px 0 var(--navy);transition:transform .2s}
+.svc:hover{transform:translateY(-4px) rotate(-1deg)}
+.svc svg{flex:none;width:44px;height:44px}
+.svc h3{font-size:1.15rem;margin:0}
+.svc:nth-child(3n+1) svg{fill:var(--blue)}.svc:nth-child(3n+2) svg{fill:#e0509a}.svc:nth-child(3n) svg{fill:#f0a500}
+.svc-art{display:block;margin:28px auto 0;width:100%;max-width:420px;border-radius:24px;box-shadow:0 10px 22px rgba(18,53,79,.15)}
+@media (max-width:860px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.svc-grid{grid-template-columns:1fr}}
+</style>
+<section id="services" style="background:var(--cream)">
+  <div class="wrap">
+    <h2 class="sec-title" data-i18n="svc_h">Els nostres serveis</h2>
+    <p class="sec-sub" data-i18n="svc_sub">Tot el que la teva mascota necessita per estar guapa, neta i feliç.</p>
+    <div class="svc-grid">
+      <div class="svc"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="14" cy="26" rx="7" ry="10"/><ellipse cx="29" cy="14" rx="7" ry="10"/><ellipse cx="45" cy="14" rx="7" ry="10"/><ellipse cx="58" cy="27" rx="6" ry="9"/><path d="M32 30c-10 0-20 10-20 20 0 7 6 9 12 8 5-1 6-2 8-2s3 1 8 2c6 1 12-1 12-8 0-10-10-20-20-20z"/></svg><h3 data-i18n="svc1">Perruqueria canina i felina</h3></div>
+      <div class="svc"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="14" cy="26" rx="7" ry="10"/><ellipse cx="29" cy="14" rx="7" ry="10"/><ellipse cx="45" cy="14" rx="7" ry="10"/><ellipse cx="58" cy="27" rx="6" ry="9"/><path d="M32 30c-10 0-20 10-20 20 0 7 6 9 12 8 5-1 6-2 8-2s3 1 8 2c6 1 12-1 12-8 0-10-10-20-20-20z"/></svg><h3 data-i18n="svc2">Talls de races</h3></div>
+      <div class="svc"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="14" cy="26" rx="7" ry="10"/><ellipse cx="29" cy="14" rx="7" ry="10"/><ellipse cx="45" cy="14" rx="7" ry="10"/><ellipse cx="58" cy="27" rx="6" ry="9"/><path d="M32 30c-10 0-20 10-20 20 0 7 6 9 12 8 5-1 6-2 8-2s3 1 8 2c6 1 12-1 12-8 0-10-10-20-20-20z"/></svg><h3 data-i18n="svc3">Bany i higiene</h3></div>
+      <div class="svc"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="14" cy="26" rx="7" ry="10"/><ellipse cx="29" cy="14" rx="7" ry="10"/><ellipse cx="45" cy="14" rx="7" ry="10"/><ellipse cx="58" cy="27" rx="6" ry="9"/><path d="M32 30c-10 0-20 10-20 20 0 7 6 9 12 8 5-1 6-2 8-2s3 1 8 2c6 1 12-1 12-8 0-10-10-20-20-20z"/></svg><h3 data-i18n="svc4">Tractaments dermatològics</h3></div>
+      <div class="svc"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="14" cy="26" rx="7" ry="10"/><ellipse cx="29" cy="14" rx="7" ry="10"/><ellipse cx="45" cy="14" rx="7" ry="10"/><ellipse cx="58" cy="27" rx="6" ry="9"/><path d="M32 30c-10 0-20 10-20 20 0 7 6 9 12 8 5-1 6-2 8-2s3 1 8 2c6 1 12-1 12-8 0-10-10-20-20-20z"/></svg><h3 data-i18n="svc5">Assessorament alimentari adaptat a cada tipus de raça i pell</h3></div>
+      <div class="svc"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="14" cy="26" rx="7" ry="10"/><ellipse cx="29" cy="14" rx="7" ry="10"/><ellipse cx="45" cy="14" rx="7" ry="10"/><ellipse cx="58" cy="27" rx="6" ry="9"/><path d="M32 30c-10 0-20 10-20 20 0 7 6 9 12 8 5-1 6-2 8-2s3 1 8 2c6 1 12-1 12-8 0-10-10-20-20-20z"/></svg><h3 data-i18n="svc6">Accessoris</h3></div>
+    </div>
+    <img class="svc-art" src="img/General/xipxap3-1.jpg" alt="Gossets de diferents races" data-i18n-alt="svc_alt" width="780" height="700" loading="lazy">
+  </div>
+</section>
+
+<style>
+/* Marcs de fotos: tots comparteixen .frame; cada carpeta té el seu acabat */
+.frame{--b:14px;position:relative;margin:0;border:var(--b) solid;transition:transform .25s ease}
+.frame img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#eee}
+.wood-dark{border-color:rgba(255,255,255,.16) rgba(0,0,0,.28) rgba(0,0,0,.50) rgba(255,255,255,.05);
+background-color:#4a2e1a;
+background-image:radial-gradient(ellipse 16px 6px at 18% 22%,rgba(0,0,0,.35),transparent 70%),radial-gradient(ellipse 14px 5px at 82% 78%,rgba(0,0,0,.3),transparent 70%),
+repeating-linear-gradient(92deg,rgba(0,0,0,.26) 0 1px,transparent 1px 5px),repeating-linear-gradient(88deg,rgba(255,255,255,.07) 0 2px,transparent 2px 11px),
+linear-gradient(180deg,#6a4427,#43291a 50%,#5a3a22);
+box-shadow:0 12px 20px rgba(40,22,8,.35),inset 0 0 0 1px rgba(0,0,0,.55)}
+.wood-dark img{box-shadow:0 0 0 2px rgba(0,0,0,.6),0 0 10px 3px rgba(0,0,0,.55)}
+.frame-white{--b:12px;border-color:#fff #ece6da #ded6c6 #f6f1e7;background:linear-gradient(145deg,#fffefb,#f5f0e6);
+box-shadow:0 10px 18px rgba(80,65,40,.2),inset 0 0 0 1px rgba(0,0,0,.05)}
+.frame-white img{box-shadow:0 0 0 1px rgba(0,0,0,.18),inset 0 0 8px rgba(0,0,0,.2)}
+.frame-blue{--b:12px;border-color:#5cc0f5 #1789c9 #0f6aa0 #3ba7e0;background:#2aa0e0;box-shadow:0 10px 18px rgba(18,53,79,.28)}
+.frame-magenta{--b:12px;border-color:#fbc4e0 #f08ac0 #e56aad #f6a6cf;background:#f6a6cf;box-shadow:0 10px 18px rgba(150,40,100,.25)}
+/* Marc divertit: blau per fora, magenta clar amb puntets per dins */
+.frame-fun{--b:12px;border-color:#5cc0f5 #1789c9 #0f6aa0 #3ba7e0;padding:12px;
+background-color:#f6a6cf;background-image:radial-gradient(circle,#fff 2.2px,transparent 2.8px);background-size:15px 15px;box-shadow:0 12px 20px rgba(18,53,79,.3)}
+.frame-fun img{box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(0,0,0,.15)}
+@media (max-width:560px){.frame{--b:9px}.frame-fun{padding:8px}}
+</style>
+<div class="wave" style="background:var(--cream)"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#f3e2c4" d="M0,30 C120,0 240,0 360,30 S600,60 720,30 S960,0 1080,30 S1320,60 1440,30 L1440,60 L0,60 Z"/></svg></div>
+
+<style>
+.gal{background:#f3e2c4}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 22px;margin-top:10px}
+.gal-grid .frame:nth-child(odd){transform:rotate(-1.6deg)}
+.gal-grid .frame:nth-child(even){transform:rotate(1.4deg)}
+.gal-grid .frame:hover{transform:rotate(0) scale(1.04);z-index:2}
+.gal-art{display:block;margin:34px auto 0;width:100%;max-width:380px;border-radius:24px;box-shadow:0 10px 22px rgba(18,53,79,.18)}
+@media (max-width:860px){.gal-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.gal-grid{grid-template-columns:repeat(2,1fr);gap:20px 14px}}
+</style>
+<section class="gal" id="gallery">
+  <div class="wrap">
+    <h2 class="sec-title" data-i18n="gal_h">Clients amb molt d'estil</h2>
+    <p class="sec-sub" data-i18n="gal_sub">Alguns dels nostres models just després de la seva visita a la perruqueria.</p>
+    <div class="gal-grid">
+      <figure class="frame wood-dark"><img src="img/Perruqueria/Gos1.jpg" alt="Gos amb el pelatge acabat de tallar" data-i18n-alt="dog_alt" width="307" height="411" loading="lazy"></figure>
+      <figure class="frame wood-dark"><img src="img/Perruqueria/Gos2.jpg" alt="Gos amb el pelatge acabat de tallar" data-i18n-alt="dog_alt" width="306" height="412" loading="lazy"></figure>
+      <figure class="frame wood-dark"><img src="img/Perruqueria/Gos3.jpg" alt="Gos amb el pelatge acabat de tallar" data-i18n-alt="dog_alt" width="307" height="412" loading="lazy"></figure>
+      <figure class="frame wood-dark"><img src="img/Perruqueria/Gos4.jpg" alt="Gos amb el pelatge acabat de tallar" data-i18n-alt="dog_alt" width="309" height="413" loading="lazy"></figure>
+      <figure class="frame wood-dark"><img src="img/Perruqueria/Gos5.jpg" alt="Gos amb el pelatge acabat de tallar" data-i18n-alt="dog_alt" width="308" height="412" loading="lazy"></figure>
+      <figure class="frame wood-dark"><img src="img/Perruqueria/Gos6.jpg" alt="Gos amb el pelatge acabat de tallar" data-i18n-alt="dog_alt" width="311" height="413" loading="lazy"></figure>
+      <figure class="frame wood-dark"><img src="img/Perruqueria/Gos7.jpg" alt="Gos amb el pelatge acabat de tallar" data-i18n-alt="dog_alt" width="309" height="415" loading="lazy"></figure>
+      <figure class="frame wood-dark"><img src="img/Perruqueria/Gos8.jpg" alt="Gos amb el pelatge acabat de tallar" data-i18n-alt="dog_alt" width="305" height="411" loading="lazy"></figure>
+    </div>
+    <img class="gal-art" src="img/General/xipxap77.png" alt="Un beagle assegut" data-i18n-alt="gal_alt" width="780" height="700" loading="lazy">
+  </div>
+</section>
+<div class="wave" style="background:#f3e2c4"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#fdeaf4" d="M0,30 C120,0 240,0 360,30 S600,60 720,30 S960,0 1080,30 S1320,60 1440,30 L1440,60 L0,60 Z"/></svg></div>
+
+<style>
+.shop{background:var(--blush)}
+.shop-row{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;margin-top:30px}
+.shop-row h3{font-size:1.55rem;color:#c23a85}
+.shop-row p{margin:0 0 .8em}
+.food-pics{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.food-pics .frame:first-child{transform:rotate(-2deg)}
+.food-pics .frame:last-child{transform:rotate(2deg)}
+.food-pics .frame:hover{transform:rotate(0) scale(1.03)}
+.chips{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{font:600 1rem var(--display);padding:7px 18px;border-radius:99px;border:2.5px solid var(--navy);background:#fff;box-shadow:0 3px 0 var(--navy)}
+.chips li:nth-child(4n+1){background:#bfe6fa}.chips li:nth-child(4n+2){background:#fbc4e0}.chips li:nth-child(4n+3){background:#ffe08a}.chips li:nth-child(4n){background:#c9f0cf}
+.food-art{display:block;width:100%;max-width:340px;border-radius:24px;margin:18px 0 0;box-shadow:0 10px 22px rgba(18,53,79,.15)}
+@media (max-width:860px){.shop-row{grid-template-columns:1fr}}
+</style>
+<section class="shop" id="shop">
+  <div class="wrap">
+    <h2 class="sec-title" data-i18n="shop_h">La nostra botiga</h2>
+    <p class="sec-sub" data-i18n="shop_sub">Menjar, snacks, joguines i complements escollits amb cura.</p>
+
+    <div class="shop-row">
+      <div>
+        <h3 data-i18n="food_h">Pinsos i menjar</h3>
+        <p data-i18n="food_p1">Les nostres marques estan 100% orientades a la cura de la pell: principalment hipoal·lèrgiques, monoproteiques i sense conservants artificials.</p>
+        <p data-i18n="food_p2">Gran varietat de snacks per a gossos, però també per a gats, el gran absent a les botigues especialitzades, i això ens diferencia.</p>
+        <p data-i18n="food_p3">Terrines de menjar humit 100% natural i menjar deshidratat (Naku).</p>
+        <img class="food-art" src="img/General/xipxap66.png" alt="Un gos amb el bol i un gat" data-i18n-alt="food_alt" width="780" height="700" loading="lazy">
+      </div>
+      <div class="food-pics">
+        <figure class="frame frame-white"><img src="img/Alimentacio/Comida1.jpg" alt="Snacks i menjar per a mascotes" data-i18n-alt="food_img_alt" width="308" height="413" loading="lazy"></figure>
+        <figure class="frame frame-white"><img src="img/Alimentacio/Comida2.jpg" alt="Snacks i joguines per a gossos" data-i18n-alt="food_img_alt2" width="307" height="409" loading="lazy"></figure>
+      </div>
+    </div>
+
+    <div class="shop-row" style="margin-top:50px">
+      <div>
+        <h3 data-i18n="acc_h">Accessoris</h3>
+        <ul class="chips">
+          <li data-i18n="acc1">Corretges</li>
+          <li data-i18n="acc2">Collars</li>
+          <li data-i18n="acc3">Joguines per a gossos, gats i rosegadors</li>
+          <li data-i18n="acc4">Antiparasitaris</li>
+        </ul>
+      </div>
+      <div></div>
+    </div>
+  </div>
+</section>
+<div class="wave" style="background:var(--blush)"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#e6f5fc" d="M0,30 C120,0 240,0 360,30 S600,60 720,30 S960,0 1080,30 S1320,60 1440,30 L1440,60 L0,60 Z"/></svg></div>
+
+<style>
+.bed{background:var(--sky)}
+.bed-grid{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:40px;align-items:center;justify-content:center}
+.star{display:inline-block;background:var(--sun);border:3px solid var(--navy);border-radius:99px;padding:3px 16px;font:700 .95rem var(--display);transform:rotate(-3deg);box-shadow:0 4px 0 var(--navy);margin-bottom:12px}
+.bed h2{font-size:clamp(1.7rem,4.5vw,2.4rem);color:var(--blue-d)}
+.bed h3{font-size:1.1rem;margin:18px 0 6px}
+.parts{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.parts li{padding-left:28px;position:relative}
+.parts li::before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border-radius:50%;background:#e0509a;box-shadow:inset 0 0 0 4px #fbc4e0}
+.bed-art{display:block;width:100%;max-width:360px;border-radius:24px;margin-top:22px;box-shadow:0 10px 22px rgba(18,53,79,.15)}
+.bed .frame{transform:rotate(-2deg)}
+@media (max-width:800px){.bed-grid{grid-template-columns:1fr}.bed .frame{max-width:320px;margin:0 auto}.parts{grid-template-columns:1fr}}
+</style>
+<section class="bed" id="bed">
+  <div class="wrap bed-grid">
+    <figure class="frame frame-fun"><img src="img/Accessoris/Acessori1.png" alt="Llit per a mascotes" data-i18n-alt="bed_alt" width="309" height="411" loading="lazy"></figure>
+    <div>
+      <span class="star" data-i18n="star">Producte estrella</span>
+      <h2 data-i18n="bed_h">Els llits viscoelàstics</h2>
+      <p data-i18n="bed_p">Llits de viscoelàstica ideals per a races grans i per a gossos amb problemes articulars.</p>
+      <h3 data-i18n="bed_h3">Com estan fets</h3>
+      <ul class="parts">
+        <li data-i18n="bed1">Funda dels laterals</li>
+        <li data-i18n="bed2">Farciment dels laterals</li>
+        <li data-i18n="bed3">Coixí central-matalàs</li>
+        <li data-i18n="bed4">Coixí de farciment</li>
+        <li data-i18n="bed5">Funda del coixí de farciment</li>
+      </ul>
+      <img class="bed-art" src="img/General/xipxap4-1.png" alt="Un gos estirat sobre un llit" data-i18n-alt="bed_art_alt" width="780" height="700" loading="lazy">
+    </div>
+  </div>
+</section>
+<div class="wave" style="background:var(--sky)"><svg viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#1b86c6" d="M0,30 C120,0 240,0 360,30 S600,60 720,30 S960,0 1080,30 S1320,60 1440,30 L1440,60 L0,60 Z"/></svg></div>
+
+<style>
+.contact{background:var(--blue);color:#fff;padding-bottom:56px}
+.contact .sec-title{color:#fff}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px}
+.card{background:#fff;color:var(--navy);border-radius:24px;border:3px solid var(--navy);box-shadow:0 7px 0 var(--navy);padding:22px}
+.card h3{font-size:1.3rem;color:var(--blue-d);margin-bottom:.6em}
+.card p{margin:0 0 .5em}
+.card a{font-weight:700}
+.big-tel{font:600 1.35rem var(--display);text-decoration:none}
+.open{display:inline-block;font:700 .9rem var(--body);padding:4px 14px;border-radius:99px;margin-bottom:12px}
+.open[hidden]{display:none}
+.open.on{background:#c9f0cf;color:#14602a}.open.off{background:#ffd3d3;color:#8a1c1c}
+.hours{width:100%;border-collapse:collapse}
+.hours th,.hours td{text-align:left;padding:8px 6px;border-bottom:2px dotted #c8d8e4;vertical-align:top}
+.hours td{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.hours tr.today{background:#fff3c4}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+.facade{display:flex;gap:16px;align-items:center;margin-top:20px}
+.facade img{width:150px;flex:none;border-radius:16px;border:4px solid #fff;box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.social{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.social a{text-decoration:none;background:var(--sun);border:2.5px solid var(--navy);border-radius:99px;padding:6px 16px;color:var(--navy)}
+.social a:hover{background:var(--pink)}
+@media (max-width:760px){.c-grid{grid-template-columns:1fr}.facade img{width:110px}}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="sec-title" data-i18n="c_h">Vine a veure'ns</h2>
+    <p class="sec-sub" data-i18n="c_sub">Truca'ns o passa per la botiga. T'esperem amb la cua moguda.</p>
+    <div class="c-grid">
+      <div class="card">
+        <h3 data-i18n="c_h3">Xip Xap Masnou</h3>
+        <p><strong data-i18n="c_addr_l">Adreça</strong><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Carrer+Sant+Miquel+7+08320+El+Masnou" target="_blank" rel="noopener">C/ Sant Miquel, 7<br>08320 El Masnou (Barcelona)</a></p>
+        <p><strong data-i18n="c_tel_l">Telèfons</strong><br><a class="big-tel" href="tel:+34934408840">934 40 88 40</a><br><a class="big-tel" href="tel:+34665069128">665 06 91 28</a></p>
+        <p><strong data-i18n="c_person_l">Contacte</strong><br>María Eugenia Melo</p>
+        <p><strong>Email</strong><br><a href="mailto:caymanhava@gmail.com">caymanhava@gmail.com</a></p>
+        <div class="social">
+          <a href="https://www.instagram.com/xipxapperru/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/p/Xip-Xap-Masnou-100071697070262/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3 data-i18n="h_h3">Horari</h3>
+        <span class="open" id="openNow" hidden></span>
+        <table class="hours">
+          <tr data-days="1,2,3,4"><th scope="row" data-i18n="d1">Dilluns a dijous</th><td>10:00–14:00</td></tr>
+          <tr data-days="5"><th scope="row" data-i18n="d2">Divendres</th><td>10:00–14:00<br>16:00–20:00</td></tr>
+          <tr data-days="6"><th scope="row" data-i18n="d3">Dissabte</th><td>10:00–14:00</td></tr>
+          <tr data-days="0"><th scope="row" data-i18n="d4">Diumenge</th><td data-i18n="closed">Tancat</td></tr>
+        </table>
+        <div class="facade">
+          <img src="img/General/Fachada.jpg" alt="La persiana de la botiga, amb un gos a la banyera" data-i18n-alt="fac_alt" width="308" height="415" loading="lazy">
+          <p data-i18n="fac_p">Ens trobaràs a la persiana del gos a la banyera.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.foot{background:var(--navy);color:#cfe3f1;text-align:center;padding:26px 16px;font-size:.95rem}
+.foot img{width:44px;height:auto;display:block;margin:0 auto 8px;opacity:.9}
+.foot p{margin:0}
+</style>
+<footer class="foot">
+  <img src="img/General/Peu.png" alt="" width="44" height="44">
+  <p>© 2026 XipXap · C/ Sant Miquel, 7 · El Masnou</p>
+  <p data-i18n="foot">Fet amb amor i moltes potes</p>
+</footer>
+
+<script>
+(function(){
+  var T={es:{
+    nav_about:'Quiénes somos',nav_services:'Servicios',nav_gallery:'Galería',nav_shop:'Tienda',nav_contact:'Contacto',
+    hero_alt:'Peluquería canina y felina el Masnou',hero_h1:'Peluquería canina y felina y todo para tu mascota',
+    hero_p:'En El Masnou mimamos a tu mascota tanto como tú. Peinados, baño, piensos, juguetes y mucho más, todo en un solo lugar.',
+    hero_b1:'Pide cita',hero_b2:'Mira la tienda',
+    about_h:'Más que un negocio, un estilo de vida',
+    about_p1:'En Xip Xap somos más que un negocio: lo nuestro es un estilo de vida, en el que cuidamos al máximo cada detalle y mimamos a tu mascota tanto como tú.',
+    about_p2:'Tenemos más de 20 años de experiencia en peluquería canina y felina, formados con los mejores peluqueros caninos de Cataluña. Con amplia experiencia en el cuidado animal, asesorados por excelentes veterinarios. Además, participamos de manera activa en asociaciones dedicadas al rescate de animales.',
+    about_b1:'+20 años de experiencia',about_b2:'Formados con los mejores de Cataluña',about_b3:'Comprometidos con el rescate animal',about_alt:'Un perro y un gato',
+    svc_h:'Nuestros servicios',svc_sub:'Todo lo que tu mascota necesita para estar guapa, limpia y feliz.',
+    svc1:'Peluquería canina y felina',svc2:'Cortes de razas',svc3:'Baño e higiene',svc4:'Tratamientos dermatológicos',
+    svc5:'Asesoramiento alimentario adaptado a cada tipo de raza y piel',svc6:'Accesorios',svc_alt:'Cachorros de distintas razas',
+    gal_h:'Clientes con mucho estilo',gal_sub:'Algunos de nuestros modelos justo después de su visita a la peluquería.',
+    dog_alt:'Perro con el pelaje recién cortado',gal_alt:'Un beagle sentado',
+    shop_h:'Nuestra tienda',shop_sub:'Comida, snacks, juguetes y complementos elegidos con cariño.',
+    food_h:'Piensos y comida',
+    food_p1:'Nuestras marcas están 100% orientadas al cuidado de la piel: principalmente hipoalergénicas, monoproteicas y sin conservantes artificiales.',
+    food_p2:'Gran variedad de snacks para perros, pero también para gatos, el gran ausente en las tiendas especializadas, y eso nos diferencia.',
+    food_p3:'Tarrinas de comida húmeda 100% natural y comida deshidratada (Naku).',
+    food_alt:'Un perro con su cuenco y un gato',food_img_alt:'Snacks y comida para mascotas',food_img_alt2:'Snacks y juguetes para perros',
+    acc_h:'Accesorios',acc1:'Correas',acc2:'Collares',acc3:'Juguetes para perros, gatos y roedores',acc4:'Antiparasitarios',
+    star:'Producto estrella',bed_h:'Las camas viscoelásticas',
+    bed_p:'Camas de viscoelástica ideales para razas grandes y perros con problemas articulares.',bed_h3:'Cómo están hechas',
+    bed1:'Funda de los laterales',bed2:'Relleno de los laterales',bed3:'Cojín central-colchoneta',bed4:'Cojín de relleno',bed5:'Funda del cojín de relleno',
+    bed_alt:'Cama para mascotas',bed_art_alt:'Un perro tumbado en una cama',
+    c_h:'Ven a vernos',c_sub:'Llámanos o pasa por la tienda. Te esperamos con el rabo moviéndose.',
+    c_addr_l:'Dirección',c_tel_l:'Teléfonos',c_person_l:'Contacto',h_h3:'Horario',
+    d1:'Lunes a jueves',d2:'Viernes',d3:'Sábado',d4:'Domingo',closed:'Cerrado',
+    fac_alt:'La persiana de la tienda, con un perro en la bañera',fac_p:'Nos encontrarás en la persiana del perro en la bañera.',
+    open_on:'Abierto ahora',open_off:'Cerrado ahora',foot:'Hecho con cariño y muchas patas'},
+  en:{
+    nav_about:'About us',nav_services:'Services',nav_gallery:'Gallery',nav_shop:'Shop',nav_contact:'Contact',
+    hero_alt:'Dog and cat grooming in El Masnou',hero_h1:'Dog and cat grooming, and everything for your pet',
+    hero_p:'In El Masnou we pamper your pet as much as you do. Haircuts, baths, pet food, toys and much more, all in one place.',
+    hero_b1:'Book an appointment',hero_b2:'Browse the shop',
+    about_h:'More than a business, a way of life',
+    about_p1:'At Xip Xap we are more than a business: it is a way of life, where we look after every detail and pamper your pet as much as you do.',
+    about_p2:'We have more than 20 years of experience in dog and cat grooming, trained by the best dog groomers in Catalonia. We have broad experience in animal care and are advised by excellent vets. We also take an active part in animal rescue associations.',
+    about_b1:'20+ years of experience',about_b2:'Trained by the best in Catalonia',about_b3:'Committed to animal rescue',about_alt:'A dog and a cat',
+    svc_h:'Our services',svc_sub:'Everything your pet needs to look good, feel clean and be happy.',
+    svc1:'Dog and cat grooming',svc2:'Breed-specific cuts',svc3:'Bath and hygiene',svc4:'Dermatological treatments',
+    svc5:'Nutrition advice tailored to each breed and skin type',svc6:'Accessories',svc_alt:'Puppies of different breeds',
+    gal_h:'Clients with lots of style',gal_sub:'Some of our models just after their visit to the grooming salon.',
+    dog_alt:'Dog with a freshly groomed coat',gal_alt:'A seated beagle',
+    shop_h:'Our shop',shop_sub:'Food, snacks, toys and extras, carefully chosen.',
+    food_h:'Pet food',
+    food_p1:'Our brands are 100% focused on skin care: mostly hypoallergenic, single-protein and free of artificial preservatives.',
+    food_p2:'A wide variety of snacks for dogs, and also for cats, the great absentee in specialist shops, which sets us apart.',
+    food_p3:'Tubs of 100% natural wet food and dehydrated food (Naku).',
+    food_alt:'A dog with its bowl and a cat',food_img_alt:'Pet snacks and food',food_img_alt2:'Snacks and toys for dogs',
+    acc_h:'Accessories',acc1:'Leashes',acc2:'Collars',acc3:'Toys for dogs, cats and rodents',acc4:'Antiparasitics',
+    star:'Star product',bed_h:'Memory foam beds',
+    bed_p:'Memory foam beds, ideal for large breeds and dogs with joint problems.',bed_h3:'How they are made',
+    bed1:'Side cover',bed2:'Side filling',bed3:'Central cushion-mattress',bed4:'Filling cushion',bed5:'Filling cushion cover',
+    bed_alt:'Pet bed',bed_art_alt:'A dog lying on a bed',
+    c_h:'Come and see us',c_sub:'Call us or drop by the shop. We will be waiting with wagging tails.',
+    c_addr_l:'Address',c_tel_l:'Phone numbers',c_person_l:'Contact',h_h3:'Opening hours',
+    d1:'Monday to Thursday',d2:'Friday',d3:'Saturday',d4:'Sunday',closed:'Closed',
+    fac_alt:'The shop shutter, with a dog in a bathtub',fac_p:'Look for the shutter with the dog in the bathtub.',
+    open_on:'Open now',open_off:'Closed now',foot:'Made with love and lots of paws'}};
+  var ca={open_on:'Obert ara',open_off:'Tancat ara'};
+  var nodes=[].slice.call(document.querySelectorAll('[data-i18n]')),alts=[].slice.call(document.querySelectorAll('[data-i18n-alt]'));
+  nodes.forEach(function(n){ca[n.dataset.i18n]=n.textContent});
+  alts.forEach(function(n){ca[n.dataset.i18nAlt]=n.getAttribute('alt')});
+  T.ca=ca;
+  var heroAlt=document.querySelector('.hero-img');
+  var cur='ca',pressed=[].slice.call(document.querySelectorAll('.langs button'));
+  function schedule(d,m){ // minuts des de mitjanit, hora del Masnou
+    if(d===0)return false;
+    var h=(m>=600&&m<840);
+    if(d===5)h=h||(m>=960&&m<1200);
+    return h;
+  }
+  function status(){
+    var el=document.getElementById('openNow');if(!el)return;
+    try{
+      var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()),o={};
+      p.forEach(function(x){o[x.type]=x.value});
+      var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday],m=parseInt(o.hour,10)*60+parseInt(o.minute,10),on=schedule(d,m);
+      el.hidden=false;el.className='open '+(on?'on':'off');el.textContent=T[cur][on?'open_on':'open_off'];
+      [].forEach.call(document.querySelectorAll('.hours tr'),function(r){r.classList.toggle('today',r.dataset.days.split(',').indexOf(String(d))>-1)});
+    }catch(e){}
+  }
+  function set(l){
+    cur=l;document.documentElement.lang=l;
+    nodes.forEach(function(n){var v=T[l][n.dataset.i18n];if(v!=null)n.textContent=v});
+    alts.forEach(function(n){var v=T[l][n.dataset.i18nAlt];if(v!=null)n.setAttribute('alt',v)});
+    pressed.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===l))});
+    status();
+    try{localStorage.setItem('xipxap-lang',l)}catch(e){}
+  }
+  pressed.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.lang)})});
+  var start='ca';
+  try{start=localStorage.getItem('xipxap-lang')||''}catch(e){}
+  if(!T[start]){var n=(navigator.language||'ca').slice(0,2).toLowerCase();start=T[n]?n:'ca'}
+  set(start);
+})();
+</script>
+</body>
+</html>
